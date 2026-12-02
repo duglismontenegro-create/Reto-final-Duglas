@@ -1,0 +1,9 @@
+# Secretos y estado local del reto (nunca versionar)
+.env
+partida/
+respaldos/
+*.dump
+
+# Dependencias y build del frontend
+node_modules/
+dist/
