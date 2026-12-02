@@ -1,7 +1,8 @@
 # Secretos y estado local del reto (nunca versionar)
 .env
-partida/
-respaldos/
+partida/.env
+partida/.reto/
+partida/respaldos/
 *.dump
 
 # Dependencias y build del frontend
